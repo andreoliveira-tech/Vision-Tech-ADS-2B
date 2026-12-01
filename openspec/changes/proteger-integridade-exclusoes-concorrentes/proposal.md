@@ -60,7 +60,7 @@ chamada remota, implementação, publicação ou Git. Meta de entrega: 21/11/202
 
 ## Revisão de planejamento é 20/11/2026, contador 377
 
-O responsável confirmou visualmente no Xano: workspace 149143 no plano Free,
+O responsável confirmou visualmente no Xano: workspace do projeto no plano Free,
 com somente a fonte de dados `live`; em Manage Data Sources, Add Test Data
 Sources exige upgrade. Essa informação é evidência declarada pelo responsável,
 sem nova consulta remota nesta revisão. Não há autorização nem interesse em

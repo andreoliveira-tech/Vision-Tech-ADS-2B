@@ -6,7 +6,7 @@ from apresentacao import aplicar_tema, botao_destrutivo
 import tecnicos_api as api
 import auth_session
 import exclusao_ui
-from config import load_tecnicos_api_base_url
+from config import load_tecnicos_api_base_url, tecnicos_delete_validado
 
 
 def _identificador(texto):
@@ -165,7 +165,8 @@ def render():
         estado.update(dados=None, sucesso=None, aviso=None, geracao=estado["geracao"] + 1)
         st.rerun()
 
-    exclusao_ui.render(estado, "dados", identificador, "técnico",
-        lambda identifier: api.excluir_tecnico(base, token, identifier),
-        lambda identifier: api.consultar_tecnico(base, token, identifier, confirmar_ausencia=True),
-        api.TecnicoNaoEncontrado, api.TecnicoError, lambda error: _erro_exclusao(error, estado))
+    if tecnicos_delete_validado():
+        exclusao_ui.render(estado, "dados", identificador, "técnico",
+            lambda identifier: api.excluir_tecnico(base, token, identifier),
+            lambda identifier: api.consultar_tecnico(base, token, identifier, confirmar_ausencia=True),
+            api.TecnicoNaoEncontrado, api.TecnicoError, lambda error: _erro_exclusao(error, estado))

@@ -9,7 +9,7 @@ from apresentacao import (aplicar_tema, botao_destrutivo, status_rotulo, badge_s
 import ordens_api as api
 import auth_session
 import exclusao_ui
-from config import load_ordens_api_base_url
+from config import load_ordens_api_base_url, ordens_delete_validado
 
 
 def _id(text):
@@ -172,7 +172,8 @@ def render():
                 else:
                     estado.update(ordem=conferido, sucesso="Ordem de Serviço atualizada e conferida por nova consulta.")
                 st.rerun()
-            exclusao_ui.render(estado, "ordem", atual["id_os"], "OS",
-                lambda identifier: api.excluir_ordem(base, token, identifier),
-                lambda identifier: api.consultar_ordem(base, token, identifier, confirmar_ausencia=True),
-                api.OrdemNaoEncontrada, api.OrdemError, lambda error: _erro_exclusao(error, estado))
+            if ordens_delete_validado():
+                exclusao_ui.render(estado, "ordem", atual["id_os"], "OS",
+                    lambda identifier: api.excluir_ordem(base, token, identifier),
+                    lambda identifier: api.consultar_ordem(base, token, identifier, confirmar_ausencia=True),
+                    api.OrdemNaoEncontrada, api.OrdemError, lambda error: _erro_exclusao(error, estado))

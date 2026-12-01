@@ -29,6 +29,6 @@ Nenhuma.
 
 ## Verification
 
-O cenário integrado já documentado iniciou a aplicação real por AppTest, consultou a lista e criou o descartável 13 pelo formulário, conferido por GET. Os 49 testes locais existentes incluem configuração ausente/inválida, cadastro sem campos, rejeições e resultados incertos. A ligação da URL ao workspace 149143, grupo 436987 e v1 live foi confirmada anteriormente por metadados.
+O cenário integrado já documentado iniciou a aplicação real por AppTest, consultou a lista e criou o descartável 13 pelo formulário, conferido por GET. Os 49 testes locais existentes incluem configuração ausente/inválida, cadastro sem campos, rejeições e resultados incertos. A ligação da URL ao workspace do projeto, grupo 436987 e v1 live foi confirmada anteriormente por metadados.
 
 Os critérios e as fontes de verificação estão em [tasks.md](tasks.md) e [design.md](design.md).

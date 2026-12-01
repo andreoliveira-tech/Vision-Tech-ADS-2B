@@ -112,7 +112,7 @@ As OS possuem problema relatado, status, datas de entrada e saída, valor total 
 
 - Sem endereço válido de autenticação, o envio do login permanece desabilitado. Cada módulo depende também do endereço de seu grupo de APIs.
 - A exclusão de Equipamentos exige `XANO_EQUIPAMENTOS_DELETE_VALIDATED=true`. Na execução manual, ela não é habilitada por padrão. A configuração deve ser fornecida explicitamente pelo responsável, somente para um backend em que a operação já tenha sido verificada. A configuração dos endereços das APIs, por si só, não habilita a exclusão.
-- **Exclusões de Técnicos e de OS continuam indisponíveis por segurança no backend.** Há controles preparados na interface, mas sua presença não significa que essas operações estejam liberadas. Não utilizá-los na demonstração.
+- **Exclusões de Técnicos e de OS continuam indisponíveis por segurança no backend.** Os controles da interface permanecem ocultos por padrão e só devem ser habilitados após a publicação e homologação das operações. Não utilizá-los na demonstração.
 - O acesso depende do perfil autorizado, mesmo com os endereços das APIs configurados.
 
 ## 5. Manual de utilização por jornada

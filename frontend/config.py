@@ -39,6 +39,14 @@ def equipamentos_delete_validado() -> bool:
     return os.environ.get("XANO_EQUIPAMENTOS_DELETE_VALIDATED", "").strip().lower() == "true"
 
 
+def tecnicos_delete_validado() -> bool:
+    return os.environ.get("XANO_TECNICOS_DELETE_VALIDATED", "").strip().lower() == "true"
+
+
+def ordens_delete_validado() -> bool:
+    return os.environ.get("XANO_ORDENS_DELETE_VALIDATED", "").strip().lower() == "true"
+
+
 def _load_group_url(variable: str) -> str | None:
     value = os.environ.get(variable, "").strip()
     if not value:

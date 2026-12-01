@@ -104,7 +104,7 @@ O cadastro não exigirá que o usuário forneça o identificador. As APIs aprese
 
 ### 7. Preparação mínima de Equipamento para a exclusão de clientes
 
-**Decisão:** preparar a tabela física `equipamento`, com os atributos já previstos no modelo de domínio, antes de implementar a tarefa 2.5. Na análise inicial do workspace 149143, branch `v1`, foi identificada a ausência dessa tabela, motivando sua preparação na tarefa 1.5. Conforme registrado em `tasks.md`, a preparação estrutural, a decisão técnica da 1.4 e a verificação da 1.6 foram concluídas em seus respectivos escopos. As dependências da 2.5 foram atendidas; sua implementação e verificações foram concluídas posteriormente, conforme evidências e limitações registradas na seção da tarefa 2.5. A existência da estrutura não substitui a verificação real de vínculos antes da exclusão.
+**Decisão:** preparar a tabela física `equipamento`, com os atributos já previstos no modelo de domínio, antes de implementar a tarefa 2.5. Na análise inicial do workspace do projeto, branch `v1`, foi identificada a ausência dessa tabela, motivando sua preparação na tarefa 1.5. Conforme registrado em `tasks.md`, a preparação estrutural, a decisão técnica da 1.4 e a verificação da 1.6 foram concluídas em seus respectivos escopos. As dependências da 2.5 foram atendidas; sua implementação e verificações foram concluídas posteriormente, conforme evidências e limitações registradas na seção da tarefa 2.5. A existência da estrutura não substitui a verificação real de vínculos antes da exclusão.
 
 | Atributo conceitual | Campo físico | Tipo e representação |
 | --- | --- | --- |
@@ -211,7 +211,7 @@ exige GET 404 com JSON válido, código `ERROR_CODE_NOT_FOUND` e mensagem conhec
 `Cliente não encontrado.`. Um 404 genérico não confirma exclusão.
 
 A URL sem sufixo `https://SEU-WORKSPACE.n7.xano.io/ENDPOINT`
-foi associada ao workspace 149143, grupo 436987 e branch `v1` live por GETs de
+foi associada ao workspace do projeto, grupo 436987 e branch `v1` live por GETs de
 metadados, conforme a regra de resolução de URLs do Xano.
 
 O teste integrado executou o código real do Streamlit via AppTest, sem navegador:
