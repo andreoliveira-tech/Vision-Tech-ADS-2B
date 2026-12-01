@@ -2,14 +2,7 @@
 
 ## Habilitação local autorizada em 21/11/2026
 
-Após a publicação e homologação sequencial, incluindo o caso positivo da fixture
-5 em 626, o responsável autorizou o launcher iniciar-local.cmd a definir
-XANO_EQUIPAMENTOS_DELETE_VALIDATED=true somente se ausente. Valor externo false
-prevalece; setlocal não altera ambiente permanente ou processos já ativos.
-Configuração geral continua opt-in quando a aplicação é iniciada por outros
-comandos. Preservar confirmação, invalidação de alvo, GET estrito de ausência,
-tratamento de incerteza e ausência de retry. Sem alteração backend ou garantias
-concorrentes novas; não habilita exclusões de OS/Técnicos. Contador 631.
+
 
 ## Adequação aprovada em 2026-11-16
 
@@ -17,15 +10,15 @@ Esta seção substitui as restrições históricas relativas à ausência de OS 
 
 A tela obtém o token por `auth_session.exigir_perfil("colaborador")` e o cliente envia Authorization Bearer em todos os métodos, inclusive GETs de confirmação. HTTP 401 limpa a sessão e os estados de página; 403 mantém a sessão e informa acesso negado, sem sucesso ou retry. Manter validação de Cliente, consulta de OS e confirmação de exclusão.
 
-A tabela `ordem_servico` já existe no estado documentado; reconferir remotamente `id_equipamento` e o helper de Cliente antes de publicar. A seleção prevista contém um grupo, cinco endpoints e um helper, sem recriar tabelas ou guards. Publicação seletiva e fixtures dependem de apresentação concreta. Garantias permanecem sequenciais.
+
 
 ## Registro anterior
 
 ## Context
 
-Dependências: [estrutura e integridade existentes](../garantir-integridade-cliente-equipamento/design.md), [modelo de domínio](../../../docs/domain-model.md) e contrato de Clientes. O inventário GET autorizado encontrou a tabela 908125 e a função 355571, mas nenhum grupo/endpoint de Equipamentos nem tabela de OS.
 
-Dois GETs adicionais em `/api:meta/workspace/149143/table/908125` e `/api:meta/workspace/149143/function/355571`, com `branch=v1`, `include_draft=false` e `include_xanoscript=true`, retornaram 200 e XanoScript `status: ok`. Nenhum registro foi consultado. A tabela corresponde ao arquivo local existente e não será recriada.
+
+
 
 ## Goals / Non-Goals
 
@@ -37,7 +30,7 @@ Dois GETs adicionais em `/api:meta/workspace/149143/table/908125` e `/api:meta/w
 
 ### Contrato reutilizado
 
-`equipamentos/validar_cliente` (355571) recebe `int id_cliente` obrigatório, exige valor positivo, faz `db.get cliente` e rejeita cliente inexistente com `inputerror`. Retorna o objeto `$cliente`, com identificador físico `id`, não `id_cliente`. Os endpoints usarão somente esse identificador, sem expor os demais dados pessoais da função. Não haverá uma cópia nova ou alteração da função remota.
+
 
 ### Contrato HTTP proposto
 
@@ -71,5 +64,3 @@ Testes locais de cliente HTTP e AppTest, com transporte HTTP simulado e bloqueio
 - Inventário pode mudar → reconferir antes de qualquer criação remota futura para evitar duplicação.
 
 ## Migration Plan
-
-Nenhuma migração ou publicação nesta execução. Após autorização: reconferir inventário; reutilizar tabela/função; criar grupo e endpoints não existentes; resolver a consulta de dependências contra o schema real de OS; testar com fixtures autorizadas. A Change só poderá ser arquivada após os critérios remotos pendentes serem atendidos.

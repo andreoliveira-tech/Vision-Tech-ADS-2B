@@ -12,10 +12,7 @@ A tabela de equipamentos já existe para proteger a exclusão de clientes, mas n
 
 ## What Changes
 
-- Reutilizar `equipamento` (908125) e `equipamentos/validar_cliente` (355571), conferidos por metadados em `149143/v1`.
-- Preparar cinco endpoints de CRUD e implementar cliente HTTP e interface Streamlit com os seis atributos documentados.
-- Bloquear exclusão quando houver OS e interromper a exclusão se não for possível verificar dependências, sem cascata.
-- Testar localmente com HTTP simulado, preservando o módulo de clientes.
+
 
 ## Capabilities
 

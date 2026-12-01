@@ -2,25 +2,11 @@
 
 ## Preparação de retomada em 20/11/2026
 
-Fonte dedicada de credencial do usuário fictício 3 deve substituir a seleção
-histórica em um futuro roteiro novo, sem fallback nem alteração do executor
-preservado como evidência. A política de descritores públicos foi implementada
-e testada somente em memória: dez testes, sem ler credenciais, DPAPI ou rede.
-Ver `docs/tecnicos-fonte-credencial-offline-20261120.md`. Não foi integrado leitor
-real, e a causa do login 403 antigo continua indeterminada. Contador 377.
-Antes de execução remota, revisar baseline, auditoria e orçamento E07, incluindo
-as 15 chamadas históricas; preparar roteiro simulado e obter autorização própria.
-Intervalo vigente para propostas futuras: mínimo dez segundos, substituindo a
-referência histórica de cinco segundos abaixo. Não repetir login nem liberar
-DELETEs por esta preparação; requisitos de runtime e tarefas abertas preservados.
 
-## Homologação planejada E07 (2026-11-16)
 
-As quatro APIs já existem em `149143/v1`; não executar a migração histórica
-abaixo. A [revisão E07](../../../docs/revisao-etapa07.md) identifica os GUIDs e as
-evidências locais. O [roteiro de homologação](../../../docs/plano-homologacao-etapa07.md)
-define grupos A–F, dados fictícios, resultados esperados, retenção de duas
-fixtures e teto de 137 chamadas. As tarefas de integração continuam abertas.
+
+
+
 
 O portal revalida `auth/me` em reruns; login e confirmação de PUT disparam
 sequências de chamadas. O grupo de UI depende de executor de teste que serialize
@@ -50,15 +36,7 @@ MVP. A tabela `tecnico` não possui `account_id` por essa decisão; os quatro en
 da etapa 07 permanecem inalterados e a gestão exige autenticação Xano válida e
 perfil funcional `colaborador` no backend.
 
-Essa decisão não remove nem enfraquece os controles da etapa 06: identidade pelo
-token, perfis em `user_application_profile`, vínculo técnico exclusivo em
-`user_tecnico` e provisionamento restrito continuam vigentes. O provisionador
-continua exigindo administrador com perfil colaborador e
-`pode_provisionar_perfis=true`, alvo distinto e da mesma conta. As contas técnicas
-existentes, inclusive a Conta B fictícia E06, não representam empresas operacionais
-separadas no MVP e não serão removidas ou alteradas por esta decisão. Técnicos
-continuam restritos às OS atribuídas no painel previsto; compartilhar o cadastro
-não concede acesso administrativo ao perfil técnico.
+
 
 Esta atualização é documental: não modifica endpoints, tabelas, usuários ou dados,
 nem comprova integração remota, concorrência ou rollback por falha de banco.
@@ -67,7 +45,7 @@ nem comprova integração remota, concorrência ou rollback por falha de banco.
 
 Consulte [proposal.md](proposal.md) para motivação e [spec.md](specs/gestao-tecnicos/spec.md) para os contratos observáveis.
 
-O inventário autorizado da branch `v1` do workspace `149143` encontrou `user`, `equipamento` e `cliente`, mas não `tecnico`. A tabela de autenticação atual possui os perfis `admin` e `member`. Os perfis funcionais escolhidos para a aplicação são `colaborador` e `tecnico`; a compatibilidade de provisionamento permanece dependente de uma mudança de autenticação separada. O cadastro Técnico não duplica a identidade autenticada.
+
 
 ## Goals / Non-Goals
 

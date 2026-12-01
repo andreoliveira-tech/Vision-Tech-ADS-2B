@@ -1,5 +1,9 @@
 # Design
 
+## Situação e evidências — 01/12/2026
+
+
+
 ## Correções locais autorizadas em 2026-11-18
 
 Cada carregamento renova a geração das chaves de edição, inclusive para o mesmo
@@ -8,9 +12,7 @@ confirmado e GET correspondente restaura a edição. Erro exige ação de carreg
 sem retry. Listagens antigas são descartadas antes de consultar. Avisos e sucesso
 são preservados para renderização após rerun, sem repetir HTTP.
 
-Preparar pacote separado de quatro rotas administrativas e três do painel,
-reutilizando grupo, tabelas e helpers observados no baseline. O preview desta
-etapa é uma comparação local, não dry-run da CLI nem prova do inventário atual.
+
 
 ## Estado atualizado das dependências (2026-11-13)
 
@@ -75,5 +77,3 @@ O cliente envia Bearer token recebido de sessão real. A tela de colaborador usa
 Rollback local consiste em reverter os arquivos desta Change. Nenhuma migração ou rollback remoto será executado aqui.
 
 ## Evidência de publicação remota
-
-Em 2026-11-09, as etapas autorizadas `01-tecnico-table` e `02-ordem-servico-table` foram publicadas em `149143/v1`. A etapa 02 teve preview exclusivamente `CREATE table ordem_servico`; a CLI confirmou um documento enviado. Um pull posterior somente de definições confirmou a tabela e o GUID `YMy5cTyq7_EZXyY5QraC5UNte-Q`, seus oito campos, os cinco status e as referências para `tecnico` e `equipamento`. As funções, endpoints, alterações da tabela `user`, autorização em runtime e integração Streamlit ainda não foram publicadas nem verificadas. A tarefa 4.2 permanece aberta.

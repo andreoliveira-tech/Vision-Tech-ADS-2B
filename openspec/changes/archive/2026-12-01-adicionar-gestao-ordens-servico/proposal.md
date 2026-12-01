@@ -1,5 +1,9 @@
 # Proposal
 
+## Situação da implementação — 01/12/2026
+
+
+
 ## Estado atualizado das dependências (2026-11-13)
 
 As tabelas Técnico/OS, os guards e os grupos já estão publicados. A etapa 06 tem

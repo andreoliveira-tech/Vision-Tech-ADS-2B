@@ -7,7 +7,7 @@ Define o cadastro e a consulta de técnicos da assistência técnica usando some
 ## ADDED Requirements
 
 ### Requirement: Cadastro Técnico preserva os campos do modelo
-O sistema MUST representar cada Técnico com os campos `id_tecnico`, `nome`, `especialidade`, `telefone` e `email` definidos em `docs/domain-model.md`. O identificador MUST ser gerado e preservado pelo backend. O sistema MUST NOT acrescentar credenciais, perfil de acesso ou outros atributos à entidade Técnico.
+O sistema MUST representar cada Técnico com os campos `id_tecnico`, `nome`, `especialidade`, `telefone` e `email` definidos em `docs/modelo-dominio.md`. O identificador MUST ser gerado e preservado pelo backend. O sistema MUST NOT acrescentar credenciais, perfil de acesso ou outros atributos à entidade Técnico.
 
 Como decisão de implementação do MVP aprovada pelo responsável do projeto, e não como exigência original do professor, `nome`, `especialidade`, `telefone` e `email` MUST ser obrigatórios e `email` MUST ter formato válido. O sistema MUST NOT impor unicidade de email sem requisito ou justificativa adicional. O identificador físico nativo `id` do Xano representa `id_tecnico`.
 

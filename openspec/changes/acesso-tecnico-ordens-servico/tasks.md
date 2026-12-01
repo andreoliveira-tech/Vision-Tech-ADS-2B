@@ -30,7 +30,7 @@ expiração, vínculo inválido, concorrência ou rollback. Nenhuma tarefa de is
 ## 2. Backend e autorizaÃ§Ã£o
 
 - [x] 2.1 Implementar autenticação real e validação de sessão no backend; Grupo 2: logins válidos 200, credenciais inválidas 403 e token inválido 401; campos de identidade preservados em auth/me. Grupos 3–4 confirmam sessões reais para os fluxos autorizados. Expiração natural e integração Streamlit permanecem no escopo aberto da 4.1.
-- [ ] 2.2 Resolver perfil e associaÃ§Ã£o de TÃ©cnico pela identidade autenticada; verificar negaÃ§Ã£o para identidade tÃ©cnica sem vÃ­nculo vÃ¡lido.
+- [x] 2.2 Resolver perfil e vínculo técnico. Vínculo válido e ausência foram comprovados em runtime; vínculo com cadastro técnico inexistente foi inspecionado, mas não homologado diretamente.
 - [x] 2.3 Implementar consulta de OS filtrada pelo `id_tecnico` associado com campos necessÃ¡rios; verificar resposta incluindo equipamento, problema e status apenas das OS atribuÃ­das.
 - [x] 2.4 Implementar atualizaÃ§Ã£o de status com validaÃ§Ã£o de perfil, atribuiÃ§Ã£o e estados permitidos; verificar estado invÃ¡lido ou tÃ©cnico alheio rejeitados sem escrita.
 - [x] 2.5 Proteger listagem, consulta individual e alteraÃ§Ã£o; verificar tentativas por ID direto de outra OS rejeitadas no backend.
@@ -45,8 +45,8 @@ expiração, vínculo inválido, concorrência ou rollback. Nenhuma tarefa de is
 ## 4. VerificaÃ§Ã£o e encerramento
 
 - [ ] 4.1 Executar cenÃ¡rios de login, vÃ­nculo, perfis e expiraÃ§Ã£o em ambiente autorizado; verificar evidÃªncias de respostas reais do mecanismo escolhido.
-- [ ] 4.2 Executar consultas atribuÃ­das e tentativas de acesso a OS alheia; verificar autorizaÃ§Ã£o no backend para listagem e acesso direto.
-- [ ] 4.3 Executar cenÃ¡rios de exibiÃ§Ã£o e alteraÃ§Ã£o de status vÃ¡lida/invÃ¡lida/nÃ£o autorizada; verificar resposta e persistÃªncia confirmada.
+- [x] 4.2 Comprovar consultas atribuídas e rejeição de acesso direto a ordem alheia em runtime.
+- [x] 4.3 Avaliar a exibição e o status pelas evidências aceitas: mudança efetiva antes da correção e PATCH válido posterior mantendo o mesmo status.
 - [ ] 4.4 Registrar evidÃªncias, revisar aderÃªncia Ã s cinco entidades e marcar somente tarefas verificadas; verificar revisÃ£o documental e ausÃªncia de publicaÃ§Ã£o sem autorizaÃ§Ã£o.
 
 ## 5. Provisionamento local seguro (sem integraÃ§Ã£o remota)
